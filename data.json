@@ -5,11 +5,11 @@
     "product": "BenefitBoost",
     "siteUrl": "https://getbenefitboost.com",
     "timezone": "America/New_York",
-    "updatedAt": "2026-11-29T07:54:00-05:00",
+    "updatedAt": "2026-12-01T07:45:00-05:00",
     "dataWindow": {
-      "from": "2026-10-31",
-      "to": "2026-11-29",
-      "label": "GA4 Nov 22–28 · Ads last 7 days Nov 22–28 and month to date Nov 1–29 (read ~7:54 AM ET Nov 29) · Search Console last 28 days (data to Nov 27)",
+      "from": "2026-11-01",
+      "to": "2026-11-30",
+      "label": "Ads yesterday Nov 30 and Nov 1–30 (read ~7:40 AM ET Dec 1) · GA4 Nov 30 and last 28 days Nov 3–30 · Search Console last 28 days Nov 2–29",
       "granularity": "daily"
     },
     "notes": "Public dashboard. No secrets, customer IDs, vault IDs, or private emails. GA4 and Search Console are read from the dashboards by the daily check. Daily routine appends adsMetrics.dailyRows. Daily job refreshes social.stats (Facebook Professional dashboard + Buffer; Instagram Professional dashboard @benefitboost.us) and appends socialDaily[]. GA4 social referrals stay Not connected yet until API access."
@@ -27,8 +27,8 @@
       "campaignId": "24448608398",
       "name": "BenefitBoost - US Search",
       "status": "Enabled",
-      "eligibility": "Eligible (Limited) · Bid setting limited · optimization score 70.9%",
-      "asOf": "2026-11-29",
+      "eligibility": "Eligible (Limited) · Bid setting limited, Limited by search volume · optimization score 70.5%",
+      "asOf": "2026-12-01",
       "dailyBudgetUsd": 10,
       "bidding": "Maximize clicks (max CPC limit $0.25)",
       "maxCpcUsd": 0.25,
@@ -40,18 +40,18 @@
         "matchType": "Mixed",
         "eligible": 58,
         "lowSearchVolume": 56,
-        "reviewStatus": "Read Nov 26 (MTD), all Eligible: [food stamps requirements] 32 impr/1 click/$0.16, [do i qualify for food assistance] 22, [how to check my ebt balance] 6, ebt card help 6, [qualifications for snap] 5, [foods you cant buy with ebt] 3, snap eligibility help 2, \"what can i not buy with ebt\" 2."
+        "reviewStatus": "Read Dec 1 (Nov 1-30), all Eligible: [food stamps requirements] 130 impr/8 clicks/$1.88, [do i qualify for food assistance] 22, [what do i need to apply for snap] 20, \"what do i need to apply for snap\" 17, \"what can i buy with ebt\" 8, [how to check my ebt balance] 6, ebt card help 6, [qualifications for snap] 6, \"do i qualify for food assistance\" 5; all others 0 clicks."
       },
       "negatives": 25,
       "rsa": {
         "count": 16,
         "strength": "Mix of Excellent, Good, Average; 1 Poor (paused group)",
         "finalUrl": "Topic landing pages (EBT balance, EBT grocery, benefits quiz, internet, Lifeline, warehouse clubs, tax filing, family essentials)",
-        "approval": "Nov 26: no disapprovals seen. 'SNAP eligibility and how to apply' RSA Eligible, Excellent (60 impr, 1 click, 1.67% CTR). Account banner: advertiser identity verification due by Dec 24, 2026."
+        "approval": "Dec 1: no disapprovals seen. 7 RSAs Eligible; \"SNAP eligibility and how to apply\" Excellent (184 impr, 8 clicks). 6 RSAs Not eligible only because their ad group is paused. Account banner: advertiser identity verification due by Dec 24, 2026."
       },
       "colorKey": "green",
       "hex": "#34d399",
-      "notes": "Nov 29 ~7:54 AM ET read (no ad changes). Eligible (Limited), reason: Bid setting limited. Budget $10/day, max CPC cap $0.25 (older notes saying $0.20 are wrong; cap was raised Nov 20). Optimization score 70.9%. Last 7 days Nov 22-28: 144 impressions, 1 click, $0.16 cost, 0.69% CTR, $0.16 CPC. Month to date Nov 1-29: 161 impressions, 2 clicks, $0.40, 1.24% CTR, $0.20 avg CPC. Per-day breakdown for Nov 26-28 was not itemized in this read, so dailyRows still end Nov 25. Advertiser identity verification due 2026-12-24."
+      "notes": "Dec 1 ~7:40 AM ET read (no ad changes). Eligible (Limited): Bid setting limited, Limited by search volume. Budget $10/day, max CPC cap $0.25 (raised by Javier Nov 20). Optimization score 70.5%. Nov 30: 38 impr, 6 clicks, $1.48. Nov 1-30: 237 impr, 8 clicks, $1.88. Search terms with clicks (Nov 24-30): how do i get food stamps 2, what are the qualifications to get food stamps 2, how to get snap 1, snap qualification 1. No irrelevant terms seen, so no negatives added. Advertiser identity verification due 2026-12-24."
     },
     {
       "id": "florida",
@@ -59,7 +59,7 @@
       "name": "BenefitBoost - Florida SNAP Dates - Search",
       "status": "Paused",
       "eligibility": "Paused",
-      "asOf": "2026-11-29",
+      "asOf": "2026-12-01",
       "dailyBudgetUsd": 10,
       "bidding": "Maximize clicks",
       "maxCpcUsd": 0.25,
@@ -84,26 +84,26 @@
   ],
   "adsMetrics": {
     "awaitingData": false,
-    "throughDate": "2026-11-29",
+    "throughDate": "2026-11-30",
     "totals": {
-      "impressions": 161,
-      "clicks": 2,
-      "costUsd": 0.4,
-      "ctrPct": 1.24,
-      "avgCpcUsd": 0.2
+      "impressions": 237,
+      "clicks": 8,
+      "costUsd": 1.88,
+      "ctrPct": 3.38,
+      "avgCpcUsd": 0.24
     },
     "byCampaign": {
       "nationwide": {
-        "impressions": 161,
-        "clicks": 2,
-        "costUsd": 0.4,
-        "note": "Month to date Nov 1-29 (read Nov 29 ~7:54 AM ET): 161 impressions, 2 clicks, 1.24% CTR, $0.20 avg CPC, $0.40 cost. Last 7 days Nov 22-28: 144 impressions, 1 click, 0.69% CTR, $0.16 CPC, $0.16 cost. Campaign Eligible (Limited) — Bid setting limited; $10/day; $0.25 max CPC cap."
+        "impressions": 237,
+        "clicks": 8,
+        "costUsd": 1.88,
+        "note": "November total Nov 1-30 (read Dec 1 ~7:40 AM ET): 237 impressions, 8 clicks, 3.38% CTR, $0.24 avg CPC, $1.88. Yesterday Nov 30: 38 impressions, 6 clicks, 15.79% CTR, $0.25 CPC, $1.48. Last 7 days Nov 24-30 search terms: 143 impr, 6 clicks, $1.40. Eligible (Limited): Bid setting limited, Limited by search volume. $10/day; $0.25 max CPC cap."
       },
       "florida": {
         "impressions": 0,
         "clicks": 0,
         "costUsd": 0,
-        "note": "Campaign Paused (Nov 29 read). $0 and 0 clicks month to date."
+        "note": "Paused (Dec 1 read). $0 and 0 clicks Nov 1-30 and Nov 30."
       }
     },
     "dailyRows": [
@@ -330,6 +330,22 @@
         "clicks": 0,
         "costUsd": 0,
         "status": "Paused"
+      },
+      {
+        "date": "2026-11-30",
+        "campaign": "nationwide",
+        "impressions": 38,
+        "clicks": 6,
+        "costUsd": 1.48,
+        "status": "Eligible (Limited)"
+      },
+      {
+        "date": "2026-11-30",
+        "campaign": "florida",
+        "impressions": 0,
+        "clicks": 0,
+        "costUsd": 0,
+        "status": "Paused"
       }
     ]
   },
@@ -337,110 +353,141 @@
     "ga4MeasurementId": "G-GX501BDC70",
     "searchConsole": "Verified (URL prefix https://getbenefitboost.com/)",
     "status": "Connected (read from dashboards)",
-    "asOf": "2026-11-29",
-    "note": "GA4 Nov 22-28: 43 active users, 43 sessions (Organic Social 41, Paid Search 2), 52 views. Sources: m.facebook.com referral 20, facebook.com referral 20, google/cpc 2, lm.facebook.com 1. Top pages: /guides/christmas-dinner-on-a-snap-budget 5, /guides/meal-planning-on-a-snap-budget 5, /signup 5, /guides/check-ebt-balance 4, /resources 4. Search Console 28d (to Nov 27): 30 clicks, 7.04K impressions, CTR 0.4%, avg position 23.6. Top pages: /guides/thanksgiving-on-a-snap-budget 19/1,119; /ebt-schedule/new-york 2/623; /guides/low-cost-internet-by-provider 1/556; /guides/low-cost-internet 1/305; /guides/florida-snap-deposit-schedule 1/274. GSC showed 6 unread messages (not opened). Indexing counts were not re-read today (last: 88 indexed, 74 not indexed).",
+    "asOf": "2026-12-01",
+    "note": "GA4 Nov 30: 5 users, 5 sessions, 6 views (Organic Social 4, Paid Search 1). GA4 28d Nov 3-30: 151 users, 154 sessions, 167 views (Organic Social 112, Paid Search 28, Direct 11). Search Console 28d Nov 2-29: 34 clicks, 7.67K impressions, CTR 0.4%, avg position 25. Indexing (sitemap, updated Nov 26): 102 indexed, 68 not indexed (66 Discovered - currently not indexed, 2 Page with redirect).",
     "metrics": {
-      "users": 43,
-      "sessions": 43,
-      "pageviews": 52,
-      "window": "GA4 last 7 days Nov 22-28",
-      "users28d": 125,
-      "sessions28d": 128,
-      "pageviews28d": 111,
+      "users": 151,
+      "sessions": 154,
+      "pageviews": 167,
+      "window": "GA4 last 28 days Nov 3-30",
+      "users28d": 151,
+      "sessions28d": 154,
+      "pageviews28d": 167,
       "engagementRate28dPct": 46.15,
-      "channels7d": {
-        "Organic Social": 41,
-        "Paid Search": 2
-      },
       "channels28d": {
-        "Cross-network": 23,
-        "Paid Search": 19,
-        "Direct": 8,
-        "Unassigned": 2,
-        "Organic Social": 1
+        "Organic Social": 112,
+        "Paid Search": 28,
+        "Direct": 11
       },
       "topPages": [
         {
-          "path": "/guides/christmas-dinner-on-a-snap-budget",
-          "views": 5
+          "path": "/snap-deposit-schedule",
+          "views": 29
         },
         {
-          "path": "/guides/meal-planning-on-a-snap-budget",
-          "views": 5
+          "path": "/guides/florida-snap-deposit-schedule",
+          "views": 15
         },
         {
-          "path": "/signup",
-          "views": 5
+          "path": "/",
+          "views": 14
         },
         {
-          "path": "/guides/check-ebt-balance",
-          "views": 4
+          "path": "/next-deposit",
+          "views": 11
         },
         {
-          "path": "/resources",
-          "views": 4
+          "path": "/guides/thanksgiving-on-a-snap-budget",
+          "views": 10
         }
       ],
       "topStates": [
         {
           "state": "Oregon",
-          "users": 7
-        },
-        {
-          "state": "North Carolina",
-          "users": 4
-        },
-        {
-          "state": "Texas",
-          "users": 2
-        },
-        {
-          "state": "Norrbotten County (Sweden)",
-          "users": 2
+          "users": 42
         },
         {
           "state": "(not set)",
-          "users": 2
+          "users": 32
+        },
+        {
+          "state": "Norrbotten County (Sweden)",
+          "users": 15
+        },
+        {
+          "state": "Texas",
+          "users": 15
+        },
+        {
+          "state": "North Carolina",
+          "users": 12
+        },
+        {
+          "state": "County Dublin (Ireland)",
+          "users": 10
         },
         {
           "state": "Iowa",
-          "users": 1
+          "users": 6
         },
         {
           "state": "Tennessee",
-          "users": 1
+          "users": 6
+        },
+        {
+          "state": "Nebraska",
+          "users": 5
+        },
+        {
+          "state": "Alabama",
+          "users": 2
         }
       ],
-      "organicClicks": 30,
-      "organicImpressions": 7040,
+      "organicClicks": 34,
+      "organicImpressions": 7670,
       "organicCtrPct": 0.4,
-      "avgPosition": 23.6,
-      "organicWindow": "Search Console last 28 days (to Nov 27)",
+      "avgPosition": 25,
+      "organicWindow": "Search Console last 28 days (Nov 2–29)",
       "topQueries": [
         {
           "query": "low cost internet plans",
           "clicks": 1,
-          "impressions": 41
+          "impressions": 44
         },
         {
           "query": "does ebt give extra for thanksgiving",
           "clicks": 1,
-          "impressions": 37
+          "impressions": 40
         },
         {
           "query": "ebt deposit dates",
           "clicks": 1,
-          "impressions": 33
+          "impressions": 32
         },
         {
           "query": "low income car insurance",
           "clicks": 1,
-          "impressions": 21
+          "impressions": 26
         },
         {
           "query": "cash assistance schedule 2026",
           "clicks": 1,
           "impressions": 9
+        },
+        {
+          "query": "low cost internet",
+          "clicks": 0,
+          "impressions": 124
+        },
+        {
+          "query": "low income internet",
+          "clicks": 0,
+          "impressions": 123
+        },
+        {
+          "query": "ebt calendar",
+          "clicks": 0,
+          "impressions": 114
+        },
+        {
+          "query": "low income internet services",
+          "clicks": 0,
+          "impressions": 109
+        },
+        {
+          "query": "ebt schedule",
+          "clicks": 0,
+          "impressions": 74
         }
       ],
       "topSearchPages": [
@@ -470,11 +517,11 @@
           "impressions": 274
         }
       ],
-      "indexedPages": 88,
-      "notIndexedPages": 74,
+      "indexedPages": 102,
+      "notIndexedPages": 68,
       "notIndexedReasons": {
-        "Discovered - currently not indexed": 73,
-        "Page with redirect": 1,
+        "Discovered - currently not indexed": 66,
+        "Page with redirect": 2,
         "Crawled - currently not indexed": 0
       },
       "organic7d": {
@@ -485,19 +532,19 @@
         "avgPosition": 31.3
       },
       "indexing": {
-        "indexed": 59,
-        "notIndexed": 98,
-        "discoveredNotIndexed": 93,
-        "crawledNotIndexed": 5,
-        "lastUpdate": "2026-11-12"
+        "indexed": 102,
+        "notIndexed": 68,
+        "discoveredNotIndexed": 66,
+        "crawledNotIndexed": 0,
+        "lastUpdate": "2026-11-26"
       },
       "yesterday": {
-        "date": "2026-11-18",
-        "users": 3,
-        "sessions": 3,
-        "pageviews": 4
+        "date": "2026-11-30",
+        "users": 5,
+        "sessions": 5,
+        "pageviews": 6
       },
-      "topStatesNote": "Not read Nov 19 (country level only: US 41, Ireland 4, Sweden 4, (not set) 5).",
+      "topStatesNote": "GA4 last 28 days Nov 3-30",
       "topCountries7d": [
         {
           "country": "United States",
@@ -513,9 +560,9 @@
         }
       ],
       "engagedSessions28d": 74,
-      "usersYesterday": 0,
-      "viewsYesterday": 0,
-      "topPagesWindow": "GA4 Nov 22–28",
+      "usersYesterday": 5,
+      "viewsYesterday": 6,
+      "topPagesWindow": "GA4 Nov 3–30",
       "organicClicks7d": 16,
       "organicImpressions7d": 2650,
       "organicCtr7dPct": 0.4,
@@ -547,8 +594,8 @@
           "impressions": 274
         }
       ],
-      "indexed": 88,
-      "notIndexed": 74
+      "indexed": 102,
+      "notIndexed": 68
     }
   },
   "affiliates": {
@@ -877,7 +924,7 @@
   "openQuestions": [
     {
       "priority": "high",
-      "item": "US Search MTD Nov 1-29: 161 impressions, 2 clicks, $0.40 at the $0.25 cap (last 7 days Nov 22-28: 144 impr, 1 click, $0.16). Status Eligible (Limited) because of Bid setting limited; optimization score 70.9%. Earlier reads found impressions concentrated in the SNAP eligibility ad group. Cap and budget stay as set."
+      "item": "US Search November total: 237 impressions, 8 clicks, $1.88 at the $0.25 cap; Nov 30 alone had 38 impr, 6 clicks, $1.48 (all on [food stamps requirements]). Eligible (Limited): Bid setting limited, Limited by search volume; optimization score 70.5%. Cap and budget stay as set."
     },
     {
       "priority": "high",
@@ -885,7 +932,7 @@
     },
     {
       "priority": "medium",
-      "item": "Search Console 28d to Nov 27: /guides/thanksgiving-on-a-snap-budget leads with 19 clicks / 1,119 impressions. Low-cost internet still has demand (plans 1 click / 41 impr; by-provider page 1/556; /guides/low-cost-internet 1/305). Consider strengthening those titles/meta if CTR stays low."
+      "item": "Search Console 28d Nov 2-29: 34 clicks, 7.67K impressions, CTR 0.4%, pos 25. Low-cost internet queries have demand but 0 clicks (low cost internet 124 impr, low income internet 123, low income internet services 109); ebt calendar 114 and ebt schedule 74 also 0 clicks. Consider stronger titles/meta on those pages."
     },
     {
       "priority": "medium",
@@ -893,7 +940,7 @@
     },
     {
       "priority": "medium",
-      "item": "GA4 Nov 22-28 shows 2 Paid Search sessions (google/cpc) while Ads last 7 days show 1 click (MTD Ads clicks are 2). Small gap remains; check for another source tagging traffic as paid if it widens."
+      "item": "GA4 Nov 30 shows 1 Paid Search session while Google Ads shows 6 clicks that day. Check landing-page tagging / GA4 on ad final URLs if the gap persists."
     },
     {
       "priority": "high",
@@ -909,7 +956,7 @@
     },
     {
       "priority": "medium",
-      "item": "Search Console: 73 pages Discovered – currently not indexed (88 indexed, up from 59). Keep resubmitting the sitemap / requesting indexing for top state pages."
+      "item": "Search Console: 66 pages Discovered – currently not indexed (102 indexed, up from 88). Keep resubmitting the sitemap / requesting indexing for top state pages."
     }
   ],
   "links": [
@@ -943,6 +990,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "summary": "Daily check: US Search Eligible (Limited), Bid setting limited + Limited by search volume; $10/day, $0.25 cap, optimization score 70.5%. Nov 30: 38 impressions, 6 clicks, $1.48 (best day so far). November total: 237 impressions, 8 clicks, $1.88, 3.38% CTR, $0.24 CPC. Florida Paused, $0. No ad changes; no irrelevant search terms. GA4 Nov 30: 5 users; 28d: 151 users, 154 sessions. Search Console 28d: 34 clicks, 7.67K impressions; indexed 102 / not indexed 68. Advertiser verification due Dec 24."
+    },
     {
       "date": "2026-11-29",
       "summary": "Daily check: US Search Eligible (Limited), Bid setting limited; $10/day, $0.25 max CPC cap, optimization score 70.9%. Last 7 days Nov 22-28: 144 impressions, 1 click, $0.16, 0.69% CTR. MTD Nov 1-29: 161 impressions, 2 clicks, $0.40, 1.24% CTR, $0.20 avg CPC. Florida still Paused, $0. No ad changes. Advertiser verification due Dec 24. GA4 Nov 22-28: 43 users, 43 sessions (Organic Social 41, Paid Search 2), 52 views. Search Console 28d to Nov 27: 30 clicks, 7.04K impressions, CTR 0.4%, pos 23.6; thanksgiving SNAP guide 19/1,119. GSC had 6 unread messages, not opened."
