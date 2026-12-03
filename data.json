@@ -5,11 +5,11 @@
     "product": "BenefitBoost",
     "siteUrl": "https://getbenefitboost.com",
     "timezone": "America/New_York",
-    "updatedAt": "2026-12-02T07:55:00-05:00",
+    "updatedAt": "2026-12-03T08:05:00-05:00",
     "dataWindow": {
-      "from": "2026-11-02",
-      "to": "2026-12-01",
-      "label": "Ads yesterday Dec 1, MTD Dec 1-2 and last 30 days Nov 2-Dec 1 (read ~7:45 AM ET Dec 2) · GA4 Dec 1 and last 28 days Nov 4-Dec 1 · Search Console last 28 days Nov 3-30",
+      "from": "2026-11-03",
+      "to": "2026-12-02",
+      "label": "Ads yesterday Dec 2, MTD Dec 1-3 and last 30 days Nov 3-Dec 2 (read ~8 AM ET Dec 3) · GA4 Dec 2 and last 28 days Nov 5-Dec 2 · Search Console last 28 days Nov 4-Dec 1",
       "granularity": "daily"
     },
     "notes": "Public dashboard. No secrets, customer IDs, vault IDs, or private emails. GA4 and Search Console are read from the dashboards by the daily check. Daily routine appends adsMetrics.dailyRows. Daily job refreshes social.stats (Facebook Professional dashboard + Buffer; Instagram Professional dashboard @benefitboost.us) and appends socialDaily[]. GA4 social referrals stay Not connected yet until API access."
@@ -28,7 +28,7 @@
       "name": "BenefitBoost - US Search",
       "status": "Enabled",
       "eligibility": "Eligible (Limited) · Bid setting limited, Limited by search volume",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "dailyBudgetUsd": 10,
       "bidding": "Maximize clicks (max CPC limit $0.25)",
       "maxCpcUsd": 0.25,
@@ -38,20 +38,20 @@
       "keywords": {
         "count": 242,
         "matchType": "Mixed",
-        "eligible": 58,
+        "eligible": 118,
         "lowSearchVolume": 56,
-        "reviewStatus": "Read Dec 2 (Nov 2-Dec 1): [food stamps requirements] 151 impr/8 clicks/$1.88, [what do i need to apply for snap] 33/2/$0.50, [do i qualify for food assistance] 22/0, \"what do i need to apply for snap\" 17/0, [qualifications for snap] 6, [how to get snap] 5. Deposit-date phrase keywords: 0 impr; several Paused as Low search volume. 248 of 281 impressions come from the SNAP eligibility and how to apply ad group."
+        "reviewStatus": "Read Dec 3 (Nov 3-Dec 2): [food stamps requirements] 175 impr/8 clicks/$1.88, [what do i need to apply for snap] 40/2/$0.50, [do i qualify for food assistance] 22/0, \"what do i need to apply for snap\" 17/0, \"what can i buy with ebt\" 8/0, [how to check my ebt balance] 6, [qualifications for snap] 6, ebt card help 6. Statuses: 118 Eligible, 43 Paused (Low search volume), 67 Not eligible (ad group paused), 14 other paused/low-volume combos."
       },
       "negatives": 25,
       "rsa": {
         "count": 16,
         "strength": "Mix of Excellent, Good, Average; 1 Poor (paused group)",
         "finalUrl": "Topic landing pages (EBT balance, EBT grocery, benefits quiz, internet, Lifeline, warehouse clubs, tax filing, family essentials)",
-        "approval": "Dec 2: no disapprovals. RSAs in active ad groups Eligible (SNAP eligibility and how to apply Excellent, 248 impr, 10 clicks). RSAs in paused ad groups Not eligible only because the group is paused. Advertiser identity verification due by Dec 24, 2026."
+        "approval": "Dec 3: 16 RSAs, none Disapproved or Eligible (limited). Enabled ads Eligible; ads in paused groups Not eligible (ad group paused). Advertiser identity verification due by Dec 24, 2026."
       },
       "colorKey": "green",
       "hex": "#34d399",
-      "notes": "Dec 2 ~7:45 AM ET read (no ad changes). Eligible (Limited). Dec 1: 44 impr, 2 clicks, $0.50. Last 30 days: 281 impr, 10 clicks, $2.38, 0 conversions. Search terms (30d, 136 terms) with clicks: how do i get food stamps 2, what are the qualifications to get food stamps 2, how to get snap 1, snap qualification 1, how to apply for snap assistance 1, application for snap program 1. No deposit-date search terms served. No irrelevant terms, so no negatives added. Advertiser identity verification due 2026-12-24."
+      "notes": "Dec 3 ~8 AM ET read (no ad changes). Eligible (Limited). Dec 2: 39 impr, 0 clicks, $0. MTD Dec 1-3: 90 impr, 2 clicks, $0.50. Last 30 days: 320 impr, 10 clicks, $2.38. Top search terms (30d): how do you qualify for snap benefits 5, do i qualify for food stamps 5, how to qualify for snap 5, how to apply for food stamps 4, how do i get food stamps 3 (2 clicks), what are the qualifications to get food stamps 2 (2 clicks). All on-topic, so no negatives added. Optimization score 77.8%. Advertiser identity verification due 2026-12-24."
     },
     {
       "id": "florida",
@@ -59,7 +59,7 @@
       "name": "BenefitBoost - Florida SNAP Dates - Search",
       "status": "Paused",
       "eligibility": "Paused",
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "dailyBudgetUsd": 10,
       "bidding": "Maximize clicks",
       "maxCpcUsd": 0.25,
@@ -79,32 +79,32 @@
       },
       "colorKey": "accent",
       "hex": "#38bdf8",
-      "notes": "Nov 29: still Paused; $0 and 0 clicks month to date. Not opened in detail beyond status and spend. Account max CPC cap is $0.25."
+      "notes": "Dec 3: still Paused; 0 impressions, $0 Dec 2 and MTD. Account max CPC cap is $0.25."
     }
   ],
   "adsMetrics": {
     "awaitingData": false,
-    "throughDate": "2026-12-01",
+    "throughDate": "2026-12-02",
     "totals": {
-      "impressions": 281,
+      "impressions": 320,
       "clicks": 10,
       "costUsd": 2.38,
-      "ctrPct": 3.56,
+      "ctrPct": 3.13,
       "avgCpcUsd": 0.24,
-      "window": "Last 30 days Nov 2-Dec 1"
+      "window": "Last 30 days Nov 3-Dec 2"
     },
     "byCampaign": {
       "nationwide": {
-        "impressions": 281,
+        "impressions": 320,
         "clicks": 10,
         "costUsd": 2.38,
-        "note": "Last 30 days Nov 2-Dec 1 (read Dec 2 ~7:45 AM ET): 281 impressions, 10 clicks, 3.56% CTR, $0.24 avg CPC, $2.38, 0 conversions. Yesterday Dec 1: 44 impressions, 2 clicks, 4.55% CTR, $0.25 CPC, $0.50. December MTD (Dec 1-2): 44 impr, 2 clicks, $0.50. Eligible (Limited): Bid setting limited, Limited by search volume. $10/day."
+        "note": "Last 30 days Nov 3-Dec 2 (read Dec 3 ~8 AM ET): 320 impressions, 10 clicks, $2.38. Yesterday Dec 2: 39 impressions, 0 clicks, $0. December MTD (Dec 1-3): 90 impr, 2 clicks, 2.22% CTR, $0.25 CPC, $0.50. Eligible (Limited): Bid setting limited, Limited by search volume. $10/day, $0.25 max CPC cap."
       },
       "florida": {
         "impressions": 0,
         "clicks": 0,
         "costUsd": 0,
-        "note": "Paused (Dec 2 read). $0 and 0 clicks Dec 1 and last 30 days."
+        "note": "Paused (Dec 3 read). $0 and 0 impressions Dec 2 and MTD."
       }
     },
     "dailyRows": [
@@ -363,6 +363,22 @@
         "clicks": 0,
         "costUsd": 0,
         "status": "Paused"
+      },
+      {
+        "date": "2026-12-02",
+        "campaign": "nationwide",
+        "impressions": 39,
+        "clicks": 0,
+        "costUsd": 0,
+        "status": "Eligible (Limited)"
+      },
+      {
+        "date": "2026-12-02",
+        "campaign": "florida",
+        "impressions": 0,
+        "clicks": 0,
+        "costUsd": 0,
+        "status": "Paused"
       }
     ]
   },
@@ -370,18 +386,18 @@
     "ga4MeasurementId": "G-GX501BDC70",
     "searchConsole": "Verified (URL prefix https://getbenefitboost.com/)",
     "status": "Connected (read from dashboards)",
-    "asOf": "2026-12-02",
-    "note": "GA4 Dec 1: 3 users, 3 sessions, 3 views (Organic Social 2, Organic Search 1). GA4 28d Nov 4-Dec 1: 154 users, 157 sessions, 170 views (Organic Social 114, Paid Search 28, Direct 11, Organic Search 2, Unassigned 2). Search Console 28d Nov 3-30: 35 clicks, 8.04K impressions, CTR 0.4%, avg position 25.5. Indexing (sitemap updated Nov 26): 102 indexed, 68 not indexed (66 Discovered - currently not indexed, 2 Page with redirect).",
+    "asOf": "2026-12-03",
+    "note": "GA4 Dec 2: 2 users, 2 sessions, 2 views (Organic Social 2). GA4 28d Nov 5-Dec 2: 156 users, 159 sessions, 172 views, 126 engaged sessions (Organic Social 116, Paid Search 28, Direct 11, Organic Search 2, Unassigned 2). Search Console 28d Nov 4-Dec 1: 37 clicks, 8.63K impressions, CTR 0.4%, avg position 26. Indexing (sitemap 11/29): 101 indexed, 69 not indexed (66 Discovered - currently not indexed, 3 Page with redirect).",
     "metrics": {
-      "users": 154,
-      "sessions": 157,
-      "pageviews": 170,
-      "window": "GA4 last 28 days Nov 4-Dec 1",
-      "users28d": 154,
-      "sessions28d": 157,
-      "pageviews28d": 170,
+      "users": 156,
+      "sessions": 159,
+      "pageviews": 172,
+      "window": "GA4 last 28 days Nov 5-Dec 2",
+      "users28d": 156,
+      "sessions28d": 159,
+      "pageviews28d": 172,
       "channels28d": {
-        "Organic Social": 114,
+        "Organic Social": 116,
         "Paid Search": 28,
         "Direct": 11,
         "Organic Search": 2,
@@ -402,7 +418,7 @@
         },
         {
           "path": "/next-deposit",
-          "views": 11
+          "views": 12
         },
         {
           "path": "/guides/thanksgiving-on-a-snap-budget",
@@ -428,7 +444,7 @@
         },
         {
           "state": "Texas",
-          "users": 15
+          "users": 16
         },
         {
           "state": "North Carolina",
@@ -436,7 +452,7 @@
         },
         {
           "state": "County Dublin (Ireland)",
-          "users": 10
+          "users": 11
         },
         {
           "state": "Iowa",
@@ -445,41 +461,33 @@
         {
           "state": "Tennessee",
           "users": 6
-        },
-        {
-          "state": "Nebraska",
-          "users": 5
-        },
-        {
-          "state": "Alabama",
-          "users": 2
         }
       ],
-      "organicClicks": 35,
-      "organicImpressions": 8040,
+      "organicClicks": 37,
+      "organicImpressions": 8630,
       "organicCtrPct": 0.4,
-      "avgPosition": 25.5,
-      "organicWindow": "Search Console last 28 days (Nov 3-30)",
+      "avgPosition": 26,
+      "organicWindow": "Search Console last 28 days Nov 4-Dec 1",
       "topQueries": [
         {
           "query": "low cost internet plans",
           "clicks": 1,
-          "impressions": 45
+          "impressions": 46
         },
         {
           "query": "does ebt give extra for thanksgiving",
           "clicks": 1,
-          "impressions": 40
+          "impressions": 41
         },
         {
           "query": "ebt deposit dates",
           "clicks": 1,
-          "impressions": 34
+          "impressions": 37
         },
         {
           "query": "low income car insurance",
           "clicks": 1,
-          "impressions": 29
+          "impressions": 31
         },
         {
           "query": "cash assistance schedule 2026",
@@ -489,61 +497,51 @@
         {
           "query": "low cost internet",
           "clicks": 0,
-          "impressions": 125
+          "impressions": 132
         },
         {
           "query": "low income internet",
           "clicks": 0,
-          "impressions": 123
+          "impressions": 132
         },
         {
           "query": "ebt calendar",
           "clicks": 0,
-          "impressions": 117
-        },
-        {
-          "query": "low income internet services",
-          "clicks": 0,
-          "impressions": 109
-        },
-        {
-          "query": "ebt schedule",
-          "clicks": 0,
-          "impressions": 75
+          "impressions": 115
         }
       ],
       "topSearchPages": [
         {
           "page": "/guides/thanksgiving-on-a-snap-budget",
           "clicks": 19,
-          "impressions": 1148
+          "impressions": 1157
         },
         {
           "page": "/guides/household-essentials-snap-doesnt-cover",
           "clicks": 3,
-          "impressions": 155
+          "impressions": 199
         },
         {
           "page": "/ebt-schedule/new-york",
           "clicks": 2,
-          "impressions": 568
+          "impressions": 515
         },
         {
           "page": "/guides/christmas-dinner-on-a-snap-budget",
           "clicks": 2,
-          "impressions": 38
+          "impressions": 51
         },
         {
           "page": "/guides/low-cost-internet-by-provider",
           "clicks": 1,
-          "impressions": 639
+          "impressions": 668
         }
       ],
-      "indexedPages": 102,
-      "notIndexedPages": 68,
+      "indexedPages": 101,
+      "notIndexedPages": 69,
       "notIndexedReasons": {
         "Discovered - currently not indexed": 66,
-        "Page with redirect": 2,
+        "Page with redirect": 3,
         "Crawled - currently not indexed": 0
       },
       "organic7d": {
@@ -554,19 +552,19 @@
         "avgPosition": 31.3
       },
       "indexing": {
-        "indexed": 102,
-        "notIndexed": 68,
+        "indexed": 101,
+        "notIndexed": 69,
         "discoveredNotIndexed": 66,
         "crawledNotIndexed": 0,
-        "lastUpdate": "2026-11-26"
+        "lastUpdate": "2026-11-29"
       },
       "yesterday": {
-        "date": "2026-12-01",
-        "users": 3,
-        "sessions": 3,
-        "pageviews": 3
+        "date": "2026-12-02",
+        "users": 2,
+        "sessions": 2,
+        "pageviews": 2
       },
-      "topStatesNote": "GA4 last 28 days Nov 4-Dec 1",
+      "topStatesNote": "GA4 last 28 days Nov 5-Dec 2",
       "topCountries7d": [
         {
           "country": "United States",
@@ -581,10 +579,10 @@
           "users": 1
         }
       ],
-      "engagedSessions28d": 74,
-      "usersYesterday": 3,
-      "viewsYesterday": 6,
-      "topPagesWindow": "GA4 Nov 3–30",
+      "engagedSessions28d": 126,
+      "usersYesterday": 2,
+      "viewsYesterday": 2,
+      "topPagesWindow": "GA4 Nov 5-Dec 2",
       "organicClicks7d": 16,
       "organicImpressions7d": 2650,
       "organicCtr7dPct": 0.4,
@@ -616,8 +614,8 @@
           "impressions": 274
         }
       ],
-      "indexed": 102,
-      "notIndexed": 68
+      "indexed": 101,
+      "notIndexed": 69
     }
   },
   "affiliates": {
@@ -946,7 +944,7 @@
   "openQuestions": [
     {
       "priority": "high",
-      "item": "US Search last 30 days (Nov 2-Dec 1): 281 impressions, 10 clicks, $2.38, 0 conversions; Dec 1: 44 impr, 2 clicks, $0.50. Deposit-date keywords get 0 impressions (several paused for low search volume); 248 of 281 impressions come from the eligibility/how-to-apply ad group. Cap and budget stay as set."
+      "item": "US Search last 30 days (Nov 3-Dec 2): 320 impressions, 10 clicks, $2.38, 0 conversions; Dec 2: 39 impr, 0 clicks. Still Eligible (Limited) by bid limit and search volume; 56 of 242 keywords flagged Low search volume. Cap and budget stay as set."
     },
     {
       "priority": "high",
@@ -954,7 +952,7 @@
     },
     {
       "priority": "medium",
-      "item": "Search Console 28d Nov 3-30: 35 clicks, 8.04K impressions, CTR 0.4%, pos 25.5. Low-cost internet queries have demand but 0 clicks (low cost internet 125 impr, low income internet 123, low income internet services 109); ebt calendar 117 and ebt schedule 75 also 0 clicks. Consider stronger titles/meta on those pages."
+      "item": "Search Console 28d Nov 4-Dec 1: 37 clicks, 8.63K impressions, CTR 0.4%, pos 26. Low-cost internet queries have demand but ~0 clicks (low cost internet 132 impr, low income internet 132); ebt calendar 115 impr, 0 clicks. Consider stronger titles/meta on those pages."
     },
     {
       "priority": "medium",
@@ -1012,6 +1010,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-03",
+      "summary": "Daily check: US Search Eligible (Limited), Bid setting limited + Limited by search volume; $10/day, $0.25 cap, optimization score 77.8%. Dec 2: 39 impressions, 0 clicks, $0. MTD Dec 1-3: 90 impr, 2 clicks, $0.50. Last 30 days: 320 impr, 10 clicks, $2.38. Florida Paused, $0. No ad changes; no irrelevant search terms. GA4 Dec 2: 2 users; 28d: 156 users, 159 sessions. Search Console 28d: 37 clicks, 8.63K impressions; indexed 101 / not indexed 69. Advertiser verification due Dec 24."
+    },
     {
       "date": "2026-12-02",
       "summary": "Daily check: US Search Eligible (Limited), Bid setting limited + Limited by search volume; $10/day. Dec 1: 44 impressions, 2 clicks, $0.50 (4.55% CTR). Last 30 days: 281 impressions, 10 clicks, $2.38, 0 conversions. Florida Paused, $0. No ad changes; no irrelevant search terms. GA4 Dec 1: 3 users; 28d: 154 users, 157 sessions. Search Console 28d: 35 clicks, 8.04K impressions; indexed 102 / not indexed 68. Advertiser verification due Dec 24."
